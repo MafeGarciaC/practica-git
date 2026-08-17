@@ -1,1 +1,1 @@
-# Proyecto de Mafe - version A
+# Proyecto Pacifica IA - version B
