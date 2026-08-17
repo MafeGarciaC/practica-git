@@ -1,2 +1,1 @@
-# Mi proyecto de práctica
-## Sección nueva
+# Proyecto Pacifica IA - version B
